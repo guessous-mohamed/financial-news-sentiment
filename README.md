@@ -15,14 +15,14 @@ Generic sentiment tools often misread finance: "Company X cuts its debt by 20%" 
 | DistilBERT, fine-tuned | **0.86** |
 | FinBERT, fine-tuned (picked on validation) | 0.83 |
 
-![Macro-F1 by experiment](images/macro_f1_by_experiment.png)
+![Macro-F1 by experiment](macro_f1_by_experiment.png)
 
 - **Transfer learning made the biggest difference.** Fine-tuned transformers beat the LSTM by about 20 points of macro-F1. Unfreezing all layers added about 17 points over feature extraction.
 - **The model rarely gets the direction wrong.** Only 6 of 726 test sentences were confused between positive and negative. Most errors are about how strong the news is, and are concentrated in sentences where human annotators also disagreed (96.5% accuracy when all annotators agreed vs. 65.6% when only half did).
 
 ### Sentiment and stock returns
 
-![Returns by sentiment](images/returns_by_sentiment.png)
+![Returns by sentiment](returns_by_sentiment.png)
 
 Applied to headlines for JPM, INTC, HD, DIS and CSCO (April 2018 to June 2020):
 
